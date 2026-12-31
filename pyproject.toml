@@ -6,6 +6,8 @@ build-backend = "setuptools.build_meta"
 name = "keywatch"
 description = "Defensive keylogger triage: baseline a computer, diff later scans, explain the risk."
 readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
 requires-python = ">=3.10"
 dependencies = ["psutil>=5.9"]
 dynamic = ["version"]

@@ -262,3 +262,7 @@ pytest
 ```
 
 The tests run offline and need no special rights. They use fixture files and fake system calls, including access-denied errors, and a fixture fails any test that tries to use the network, start a program or scan the real computer.
+
+## License
+
+[MIT](LICENSE)
