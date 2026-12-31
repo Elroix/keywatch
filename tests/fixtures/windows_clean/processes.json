@@ -1,0 +1,11 @@
+{
+  "status": "ok",
+  "issues": [],
+  "records": [
+    {"pid": 812, "name": "svchost.exe", "exe": "C:\\Windows\\System32\\svchost.exe", "user": "NT AUTHORITY\\SYSTEM", "ppid": 640},
+    {"pid": 3120, "name": "explorer.exe", "exe": "C:\\Windows\\explorer.exe", "user": "WS-01\\pat", "ppid": 3050},
+    {"pid": 4400, "name": "chrome.exe", "exe": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe", "user": "WS-01\\pat", "ppid": 3120},
+    {"pid": 4460, "name": "chrome.exe", "exe": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe", "user": "WS-01\\pat", "ppid": 4400},
+    {"pid": 5210, "name": "nvda.exe", "exe": "C:\\Program Files\\NVDA\\nvda.exe", "user": "WS-01\\pat", "ppid": 3120}
+  ]
+}

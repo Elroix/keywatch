@@ -1,0 +1,8 @@
+{
+  "status": "ok",
+  "issues": [],
+  "records": [
+    {"pid": 2200, "remote_ip": "2001:db8::20", "remote_port": 443, "status": "ESTABLISHED", "protocol": "tcp"},
+    {"pid": 6600, "remote_ip": "203.0.113.99", "remote_port": 443, "status": "ESTABLISHED", "protocol": "tcp"}
+  ]
+}

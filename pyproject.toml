@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "keywatch"
+description = "Defensive keylogger triage: baseline a computer, diff later scans, explain the risk."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["psutil>=5.9"]
+dynamic = ["version"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+keywatch = "keywatch.cli:main"
+
+[tool.setuptools]
+packages = ["keywatch", "keywatch.collectors"]
+
+[tool.setuptools.dynamic]
+version = { attr = "keywatch.__version__" }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

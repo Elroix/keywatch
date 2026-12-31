@@ -1,0 +1,7 @@
+{
+  "status": "ok",
+  "issues": [],
+  "records": [
+    {"pid": 5210, "kind": "low_level_keyboard_hook", "detail": "WH_KEYBOARD_LL"}
+  ]
+}

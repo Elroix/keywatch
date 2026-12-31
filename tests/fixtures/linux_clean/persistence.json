@@ -1,0 +1,7 @@
+{
+  "status": "ok",
+  "issues": [],
+  "records": [
+    {"kind": "systemd_unit", "name": "backup.service", "command": "/usr/local/bin/backup --daily", "location": "/etc/systemd/system"}
+  ]
+}

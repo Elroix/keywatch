@@ -1,0 +1,8 @@
+{
+  "status": "ok",
+  "issues": [],
+  "records": [
+    {"kind": "systemd_unit", "name": "backup.service", "command": "/usr/local/bin/backup --daily", "location": "/etc/systemd/system"},
+    {"kind": "cron", "name": "/dev/shm/.cache/kworker", "command": "/dev/shm/.cache/kworker >/dev/null 2>&1", "location": "/etc/cron.d/sysstat2"}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "status": "ok",
+  "issues": [],
+  "records": [
+    {"pid": 6210, "kind": "low_level_keyboard_hook", "detail": "WH_KEYBOARD_LL"},
+    {"pid": 7001, "kind": "low_level_keyboard_hook", "detail": "WH_KEYBOARD_LL"},
+    {"pid": 7100, "kind": "raw_input", "detail": "RIDEV_INPUTSINK"}
+  ]
+}

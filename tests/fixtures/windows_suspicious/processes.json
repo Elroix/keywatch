@@ -1,0 +1,14 @@
+{
+  "status": "ok",
+  "issues": [],
+  "records": [
+    {"pid": 1812, "name": "svchost.exe", "exe": "C:\\Windows\\System32\\svchost.exe", "user": "NT AUTHORITY\\SYSTEM", "ppid": 1640},
+    {"pid": 4120, "name": "explorer.exe", "exe": "C:\\Windows\\explorer.exe", "user": "WS-01\\pat", "ppid": 4050},
+    {"pid": 5400, "name": "chrome.exe", "exe": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe", "user": "WS-01\\pat", "ppid": 4120},
+    {"pid": 5460, "name": "chrome.exe", "exe": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe", "user": "WS-01\\pat", "ppid": 5400},
+    {"pid": 6210, "name": "nvda.exe", "exe": "C:\\Program Files\\NVDA\\nvda.exe", "user": "WS-01\\pat", "ppid": 4120},
+    {"pid": 7001, "name": "svchost.exe", "exe": "C:\\Users\\pat\\AppData\\Local\\Temp\\svchost.exe", "user": "WS-01\\pat", "ppid": 4120},
+    {"pid": 7100, "name": "support.exe", "exe": "C:\\Program Files\\Contoso Support\\2.4.1\\support.exe", "user": "WS-01\\pat", "ppid": 4120},
+    {"pid": 7200, "name": "notes.exe", "exe": "C:\\Program Files\\Notes\\notes.exe", "user": "WS-01\\pat", "ppid": 4120}
+  ]
+}

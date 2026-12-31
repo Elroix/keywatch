@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "id": "nvda-screen-reader",
+      "program": "NVDA screen reader",
+      "path": "C:\\Program Files\\NVDA\\nvda.exe",
+      "allow": [
+        "input",
+        "persistence"
+      ],
+      "justification": "Screen reader used by Pat. It needs a keyboard hook for its shortcuts. Approved by IT, ticket 1042."
+    },
+    {
+      "id": "contoso-support",
+      "program": "Contoso remote support",
+      "path": "C:\\Program Files\\Contoso Support\\*\\support.exe",
+      "allow": [
+        "input",
+        "network",
+        "persistence",
+        "change"
+      ],
+      "justification": "The IT helpdesk's remote support client. The folder name contains the version.",
+      "expires": "2099-12-31"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "status": "ok",
+  "issues": [],
+  "records": [
+    {"pid": 1, "name": "systemd", "exe": "/usr/lib/systemd/systemd", "user": "root", "ppid": 0},
+    {"pid": 1510, "name": "gnome-shell", "exe": "/usr/bin/gnome-shell", "user": "sam", "ppid": 1},
+    {"pid": 900, "name": "sshd", "exe": "/usr/sbin/sshd", "user": "root", "ppid": 1},
+    {"pid": 2200, "name": "firefox", "exe": "/usr/lib/firefox/firefox", "user": "sam", "ppid": 1510}
+  ]
+}

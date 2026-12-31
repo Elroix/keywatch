@@ -1,0 +1,7 @@
+{
+  "status": "ok",
+  "issues": [],
+  "records": [
+    {"pid": 1510, "kind": "evdev_open", "detail": "/dev/input/event3"}
+  ]
+}

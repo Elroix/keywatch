@@ -1,0 +1,8 @@
+{
+  "status": "ok",
+  "issues": [],
+  "records": [
+    {"kind": "registry_run", "name": "NVDA", "command": "\"C:\\Program Files\\NVDA\\nvda.exe\" --minimal", "location": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run"},
+    {"kind": "scheduled_task", "name": "\\Contoso\\Updater", "command": "\"C:\\Program Files\\Contoso\\updater.exe\" /check", "location": "Task Scheduler"}
+  ]
+}

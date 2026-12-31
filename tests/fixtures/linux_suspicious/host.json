@@ -1,0 +1,5 @@
+{
+  "platform": "linux",
+  "hostname": "lab-01",
+  "elevated": true
+}

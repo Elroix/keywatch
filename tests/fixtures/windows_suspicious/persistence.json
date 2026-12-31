@@ -1,0 +1,10 @@
+{
+  "status": "ok",
+  "issues": [],
+  "records": [
+    {"kind": "registry_run", "name": "NVDA", "command": "\"C:\\Program Files\\NVDA\\nvda.exe\" --minimal", "location": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run"},
+    {"kind": "scheduled_task", "name": "\\Contoso\\Updater", "command": "\"C:\\ProgramData\\Contoso\\updater.exe\" /check", "location": "Task Scheduler"},
+    {"kind": "registry_run", "name": "Windows Update Service", "command": "C:\\Users\\pat\\AppData\\Local\\Temp\\svchost.exe -s", "location": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run"},
+    {"kind": "registry_run", "name": "Contoso Support", "command": "\"C:\\Program Files\\Contoso Support\\2.4.1\\support.exe\" --tray", "location": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run"}
+  ]
+}

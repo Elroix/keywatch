@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+build/
+dist/
+
+# Real snapshots and reports describe a real computer. Never commit them.
+/keywatch-baseline*.json
+/keywatch-report*
